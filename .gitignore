@@ -1,0 +1,21 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+
+# Paper / docs (not for GitHub)
+paper/
+
+# Python
+__pycache__/
+*.py[cod]
+*.db
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
